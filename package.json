@@ -1,0 +1,21 @@
+{
+  "name": "practica-final-devops-cicd",
+  "version": "1.0.0",
+  "description": "Aplicacion web Hola Mundo para practica final de DevOps CI/CD con GitHub Actions.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/app.test.js"
+  },
+  "keywords": [
+    "devops",
+    "ci-cd",
+    "github-actions",
+    "docker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
