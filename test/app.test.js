@@ -23,7 +23,7 @@ function httpGet(url, resolve) {
   });
 }
 
-test("GET / responde con Hola Mundo", async () => {
+test("GET / responde con la landing page", async () => {
   const server = createServer();
   await new Promise((resolve) => server.listen(0, resolve));
 
@@ -31,7 +31,9 @@ test("GET / responde con Hola Mundo", async () => {
     const response = await request(server, "/");
 
     assert.equal(response.statusCode, 200);
-    assert.equal(response.body, "Hola Mundo desde DevOps CI/CD");
+    assert.match(response.body, /ProyectoFinalElectiva2/);
+    assert.match(response.body, /Hola Mundo desplegado con pipeline real/);
+    assert.match(response.body, /GitHub Actions/);
   } finally {
     await new Promise((resolve) => server.close(resolve));
   }
